@@ -1818,9 +1818,9 @@ numpy==2.5.4 ; python_full_version >= '3.12' \
     #   streamlit
     #   types-seaborn
     #   xgboost
-nvidia-nccl-cu12==2.32.3 ; python_full_version < '3.12' and sys_platform == 'linux' \
-    --hash=sha256:061af42ae1044816820e16b872075e243d1ac0656f51860fbc8e106c257aa83a \
-    --hash=sha256:bb94b2348e4861d5e8aa00b36c3d12d9bdf9c6369b82cbb723de0b582280a21c
+nvidia-nccl-cu12==2.32.6 ; python_full_version < '3.12' and sys_platform == 'linux' \
+    --hash=sha256:2a6e6d5ddfc08970eca872be3dfa2650b24fa10a2043974465a9cae9c64ed6d8 \
+    --hash=sha256:7a458829e9d3168d7be2247f819991ffc12e65f1a05ba269f4f635b9451076bb
     # via xgboost
 nvidia-nccl-cu13==2.32.3 ; python_full_version >= '3.12' and sys_platform == 'linux' \
     --hash=sha256:1459723080ac889d73a26edfa3e04383a7928ab31ac8f0ec43b3ea9548b04ff3 \
