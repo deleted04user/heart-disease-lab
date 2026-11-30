@@ -114,7 +114,7 @@ nvidia-nccl-cu12==2.32.3 ; python_full_version < '3.12' and sys_platform == 'lin
     # via xgboost
 nvidia-nccl-cu13==2.32.3 ; python_full_version >= '3.12' and sys_platform == 'linux'
     # via xgboost
-packaging==26.3
+packaging==26.4
     # via
     #   altair
     #   matplotlib
